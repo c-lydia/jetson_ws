@@ -1,0 +1,6 @@
+[submodule "dc_gamepad"]
+	path = dc_gamepad
+	url = https://github.com/aYukine/dc_gamepad.git
+[submodule "ds4_driver"]
+	path = ds4_driver
+	url = https://github.com/naoki-mizuno/ds4_driver.git
