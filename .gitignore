@@ -1,0 +1,7 @@
+# Local files and generated output
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+.venv/
